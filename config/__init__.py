@@ -8,6 +8,8 @@ class Settings:
         self.QUICK_LAYER_HOURS = 48
         self.SCREENSHOT = {"ENABLED": True, "INTERVAL_SECONDS": 10, "SAVE_PATH": "./data/screenshots"}
         self.AUDIO = {"ENABLED": True}
+        self.PDF = {"ENABLED": False, "WATCH_PATH": "./data/pdfs", "INTERVAL_SECONDS": 20, "RECURSIVE": False}
+
         
         # Determine absolute path to settings.yaml if not provided
         if settings_path is None:

@@ -1,3 +1,4 @@
+
 import time
 import threading
 import sys
@@ -11,6 +12,7 @@ sys.path.insert(0, parent_dir)
 
 from memora_os.config import settings
 from pipeline.ingestors.screenshot import ScreenshotListener
+
 from pipeline.ingestors.audio import AudioListener
 from pipeline.ingestors.calendar import CalendarListener
 from pipeline.ingestors.email import EmailListener
@@ -45,6 +47,8 @@ def start_memora_os():
         t.daemon = True
         t.start()
         listeners.append(screen_eye)
+
+
     
     # ... (other listeners similarly use ingest_queue) ...
         

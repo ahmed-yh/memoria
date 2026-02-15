@@ -1,3 +1,4 @@
+
 # General Settings
 MODE: "DEV" # DEV | PROD
 
@@ -7,7 +8,7 @@ GRAPH_STORAGE_PATH: "./data/graph.json"
 
 # Neo4j Settings (Optional Streaming)
 NEO4J:
-  ENABLED: True
+  ENABLED: False  # Disabled - using NetworkX only
   URI: "bolt://localhost:7687"
   AUTH: ["neo4j", "chedi123"] # Change this to your actual password
 
@@ -29,6 +30,12 @@ AUDIO:
   CHANNELS: 1
   CHUNK_SIZE: 1024
   VAD_SENSITIVITY: 3 # Voice Activity Detection level
+
+PDF:
+  ENABLED: False
+  WATCH_PATH: "./data/pdfs"
+  INTERVAL_SECONDS: 20
+  RECURSIVE: False
 
 CALENDAR:
   ENABLED: True

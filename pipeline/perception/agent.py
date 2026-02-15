@@ -75,6 +75,8 @@ class PerceptionAgent:
                  
             context_type = "Screen OCR"
             event.metadata['ocr_text'] = text_content
+
+
             
         elif event.event_type in ["EMAIL", "CALENDAR", "WEB"]:
             text_content = event.content
@@ -178,3 +180,4 @@ class PerceptionAgent:
         except Exception as e:
             print(f"[Perception] OCR Error on {image_path}: {e}")
             return ""
+
